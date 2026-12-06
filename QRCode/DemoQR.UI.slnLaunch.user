@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "DemoQR.UI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\DemoQR.API\\DemoQR.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
