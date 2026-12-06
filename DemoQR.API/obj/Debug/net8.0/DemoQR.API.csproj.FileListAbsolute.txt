@@ -1,0 +1,112 @@
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\appsettings.Development.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\appsettings.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\DemoQR.API.staticwebassets.endpoints.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\DemoQR.API.exe
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\DemoQR.API.deps.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\DemoQR.API.runtimeconfig.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\DemoQR.API.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\DemoQR.API.pdb
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\QRCoder.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.csproj.AssemblyReference.cache
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.AssemblyInfoInputs.cache
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.AssemblyInfo.cs
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.csproj.CoreCompileInputs.cache
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.MvcApplicationPartsAssemblyInfo.cs
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.MvcApplicationPartsAssemblyInfo.cache
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.sourcelink.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\scopedcss\bundle\DemoQR.API.styles.css
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\staticwebassets.build.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\staticwebassets.development.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.csproj.Up2Date
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\refint\DemoQR.API.dll
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.pdb
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\DemoQR.API.genruntimeconfig.cache
+D:\GIT-TMP\OCR - TMP\QRCode\API\DemoQR\obj\Debug\net8.0\ref\DemoQR.API.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\appsettings.Development.json
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\appsettings.json
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\DemoQR.API.staticwebassets.endpoints.json
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\DemoQR.API.exe
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\DemoQR.API.deps.json
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\DemoQR.API.runtimeconfig.json
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\DemoQR.API.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\DemoQR.API.pdb
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\QRCoder.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.csproj.AssemblyReference.cache
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.AssemblyInfoInputs.cache
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.AssemblyInfo.cs
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.csproj.CoreCompileInputs.cache
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.MvcApplicationPartsAssemblyInfo.cs
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.MvcApplicationPartsAssemblyInfo.cache
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\scopedcss\bundle\DemoQR.API.styles.css
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.csproj.Up2Date
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\refint\DemoQR.API.dll
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.pdb
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\DemoQR.API.genruntimeconfig.cache
+D:\GIT-TMP\DemoQR\DemoQR.API\obj\Debug\net8.0\ref\DemoQR.API.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\appsettings.Development.json
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\appsettings.json
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\DemoQR.API.staticwebassets.endpoints.json
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\DemoQR.API.exe
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\DemoQR.API.deps.json
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\DemoQR.API.runtimeconfig.json
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\DemoQR.API.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\DemoQR.API.pdb
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\QRCoder.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\GIT-TMP\tmp\DemoQR.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.csproj.AssemblyReference.cache
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.AssemblyInfoInputs.cache
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.AssemblyInfo.cs
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.csproj.CoreCompileInputs.cache
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.MvcApplicationPartsAssemblyInfo.cs
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.MvcApplicationPartsAssemblyInfo.cache
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\scopedcss\bundle\DemoQR.API.styles.css
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.csproj.Up2Date
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.dll
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\refint\DemoQR.API.dll
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.pdb
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\DemoQR.API.genruntimeconfig.cache
+D:\GIT-TMP\tmp\DemoQR.API\obj\Debug\net8.0\ref\DemoQR.API.dll

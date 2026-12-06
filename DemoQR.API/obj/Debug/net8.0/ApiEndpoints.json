@@ -1,0 +1,27 @@
+[
+  {
+    "ContainingType": "DemoQR.Endpoints.QrEndpoints",
+    "Method": "GenerateQr",
+    "RelativePath": "api/qr/generate",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DemoQR.Models.QrRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "QR"
+    ]
+  }
+]
